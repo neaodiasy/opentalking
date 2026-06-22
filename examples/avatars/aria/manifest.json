@@ -1,0 +1,7 @@
+{
+  "id": "aria",
+  "name": "Aria",
+  "description": "Placeholder demo avatar. Replace the assets in this directory with your own portrait/video to use a different speaker.",
+  "default_voice": "en-US-AriaNeural",
+  "license": "Placeholder — supply your own avatar before running publicly."
+}
